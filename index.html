@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mini Postre Gevea</title>
+
+    <!-- Fuente -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <div class="logo">
+            <span>G</span>
+            <div>
+                <strong>Mini Postre</strong>
+                <small>GEVEA</small>
+            </div>
+        </div>
+
+        <nav id="nav">
+
+            <a href="#inicio">Inicio</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#historia">Nuestra historia</a>
+            <a href="#contacto">Pedidos</a>
+
+        </nav>
+
+        <button class="menu" id="menu">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section id="inicio" class="hero">
+
+        <div class="hero-text">
+
+            <p class="mini-title">
+                SABORES DE PANAMÁ 🇵🇦
+            </p>
+
+            <h1>
+                Un pequeño
+                <span>momento dulce</span>
+                para disfrutar.
+            </h1>
+
+            <p class="description">
+
+                En Mini Postre Gevea transformamos los sabores
+                tradicionales de Panamá en deliciosos postres
+                preparados para compartir.
+
+            </p>
+
+            <div class="buttons">
+
+                <a href="#catalogo" class="button main-button">
+                    Explorar postres
+                </a>
+
+                <a href="#contacto" class="button outline-button">
+                    Hacer pedido
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-dessert">
+
+            <div class="circle">
+
+                <div class="cake">
+                    🍮
+                </div>
+
+            </div>
+
+            <div class="floating-card">
+
+                <strong>+6</strong>
+
+                <span>
+                    sabores<br>
+                    para elegir
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FRASE ================= -->
+
+    <section class="quote">
+
+        <span>✦</span>
+
+        <h2>
+            "Tradición que se disfruta
+            <em>en cada cucharada."</em>
+        </h2>
+
+        <span>✦</span>
+
+    </section>
+
+
+    <!-- ================= CATÁLOGO ================= -->
+
+    <section id="catalogo" class="catalog">
+
+        <div class="section-heading">
+
+            <p>DESCUBRE NUESTROS SABORES</p>
+
+            <h2>
+                Nuestros favoritos
+            </h2>
+
+        </div>
+
+
+        <div class="products">
+
+
+            <!-- PRODUCTO 1 -->
+
+            <article class="product">
+
+                <div class="product-picture dulce">
+
+                    <span>🍮</span>
+
+                    <div class="favorite">
+                        ♥
+                    </div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <div class="rating">
+                        ★★★★★
+                    </div>
+
+                    <h3>
+                        Flan Casero
+                    </h3>
+
+                    <p>
+                        Cremoso, suave y cubierto
+                        con delicioso caramelo.
+                    </p>
+
+                    <div class="product-bottom">
+
+                        <strong>
+                            $2.50
+                        </strong>
+
+                        <button onclick="agregar('Flan Casero')">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCTO 2 -->
+
+            <article class="product">
+
+                <div class="product-picture arroz">
+
+                    <span>🍚</span>
+
+                    <div class="favorite">
+                        ♥
+                    </div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <div class="rating">
+                        ★★★★★
+                    </div>
+
+                    <h3>
+                        Arroz con Leche
+                    </h3>
+
+                    <p>
+                        Dulce, cremoso y aromatizado
+                        con canela.
+                    </p>
+
+                    <div class="product-bottom">
+
+                        <strong>
+                            $2.00
+                        </strong>
+
+                        <button onclick="agregar('Arroz con Leche')">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCTO 3 -->
+
+            <article class="product">
+
+                <div class="product-picture coco">
+
+                    <span>🥥</span>
+
+                    <div class="favorite">
+                        ♥
+                    </div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <div class="rating">
+                        ★★★★★
+                    </div>
+
+                    <h3>
+                        Cocada
+                    </h3>
+
+                    <p>
+                        Dulce tropical preparado
+                        con coco.
+                    </p>
+
+                    <div class="product-bottom">
+
+                        <strong>
+                            $1.75
+                        </strong>
+
+                        <button onclick="agregar('Cocada')">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCTO 4 -->
+
+            <article class="product">
+
+                <div class="product-picture leche">
+
+                    <span>🥛</span>
+
+                    <div class="favorite">
+                        ♥
+                    </div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <div class="rating">
+                        ★★★★★
+                    </div>
+
+                    <h3>
+                        Dulce de Leche
+                    </h3>
+
+                    <p>
+                        Cremoso y dulce, inspirado
+                        en las recetas tradicionales.
+                    </p>
+
+                    <div class="product-bottom">
+
+                        <strong>
+                            $2.25
+                        </strong>
+
+                        <button onclick="agregar('Dulce de Leche')">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCTO 5 -->
+
+            <article class="product">
+
+                <div class="product-picture queso">
+
+                    <span>🧀</span>
+
+                    <div class="favorite">
+                        ♥
+                    </div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <div class="rating">
+                        ★★★★★
+                    </div>
+
+                    <h3>
+                        Quesadilla Dulce
+                    </h3>
+
+                    <p>
+                        Una combinación especial
+                        de queso y dulzura.
+                    </p>
+
+                    <div class="product-bottom">
+
+                        <strong>
+                            $2.75
+                        </strong>
+
+                        <button onclick="agregar('Quesadilla Dulce')">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCTO 6 -->
+
+            <article class="product">
+
+                <div class="product-picture frutas">
+
+                    <span>🍓</span>
+
+                    <div class="favorite">
+                        ♥
+                    </div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <div class="rating">
+                        ★★★★★
+                    </div>
+
+                    <h3>
+                        Frutas Tropicales
+                    </h3>
+
+                    <p>
+                        Una mezcla fresca y colorida
+                        de frutas.
+                    </p>
+
+                    <div class="product-bottom">
+
+                        <strong>
+                            $2.50
+                        </strong>
+
+                        <button onclick="agregar('Frutas Tropicales')">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= HISTORIA ================= -->
+
+    <section id="historia" class="story">
+
+        <div class="story-image">
+
+            <div class="big-letter">
+                G
+            </div>
+
+            <div class="story-label">
+                DESDE PANAMÁ 🇵🇦
+            </div>
+
+        </div>
+
+
+        <div class="story-text">
+
+            <p class="mini-title">
+                NUESTRA HISTORIA
+            </p>
+
+            <h2>
+                Dulces pequeños,
+                recuerdos enormes.
+            </h2>
+
+            <p>
+
+                Los postres panameños son una parte importante
+                de nuestra cultura. Sus sabores nos recuerdan
+                las reuniones familiares, las celebraciones y
+                esos momentos especiales de nuestra infancia.
+
+            </p>
+
+            <p>
+
+                <strong>Mini Postre Gevea</strong> nace para
+                llevar esa tradición a pequeñas porciones
+                llenas de sabor, ideales para compartir con
+                familiares y amigos.
+
+            </p>
+
+            <div class="stats">
+
+                <div>
+                    <strong>100%</strong>
+                    <span>Sabor</span>
+                </div>
+
+                <div>
+                    <strong>🇵🇦</strong>
+                    <span>Panameño</span>
+                </div>
+
+                <div>
+                    <strong>♥</strong>
+                    <span>Artesanal</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PEDIDOS ================= -->
+
+    <section id="contacto" class="order">
+
+        <div class="order-box">
+
+            <div>
+
+                <p class="mini-title">
+                    ¿LISTO PARA UN POSTRE?
+                </p>
+
+                <h2>
+                    Haz tu pedido
+                </h2>
+
+                <p>
+                    Déjanos tus datos y selecciona
+                    el postre que deseas.
+                </p>
+
+            </div>
+
+
+            <form id="formulario">
+
+                <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Tu nombre"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="telefono"
+                    placeholder="Tu teléfono"
+                    required
+                >
+
+                <select id="pedido" required>
+
+                    <option value="">
+                        Selecciona tu postre
+                    </option>
+
+                    <option>Flan Casero</option>
+                    <option>Arroz con Leche</option>
+                    <option>Cocada</option>
+                    <option>Dulce de Leche</option>
+                    <option>Quesadilla Dulce</option>
+                    <option>Frutas Tropicales</option>
+
+                </select>
+
+                <textarea
+                    id="mensaje"
+                    placeholder="¿Cuántos deseas?"
+                    rows="4"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Enviar pedido →
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+
+            <span>G</span>
+
+            <div>
+                <strong>Mini Postre</strong>
+                <small>GEVEA</small>
+            </div>
+
+        </div>
+
+
+        <p>
+            Pequeños postres inspirados
+            en la tradición panameña. 🇵🇦
+        </p>
+
+
+        <div class="social">
+
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">WhatsApp</a>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © <span id="year"></span>
+            Mini Postre Gevea · Panamá
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= CARRITO ================= -->
+
+    <div class="cart" id="cart">
+
+        🛒
+
+        <span id="cartNumber">
+            0
+        </span>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
