@@ -1,0 +1,1451 @@
+/* =====================================================
+   MINI POSTRE GEVEA
+   Diseño alternativo
+   ===================================================== */
+
+
+/* ================= VARIABLES ================= */
+
+:root {
+
+    --cream: #fff9f1;
+    --pink: #f4c5bd;
+    --pink-dark: #c9796c;
+
+    --brown: #4a2d24;
+    --brown-light: #765044;
+
+    --gold: #c79a54;
+
+    --white: #ffffff;
+
+    --gray: #746b67;
+
+}
+
+
+/* ================= GENERAL ================= */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    color: var(--brown);
+
+    background: var(--cream);
+
+}
+
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+
+button,
+input,
+textarea,
+select {
+
+    font-family: inherit;
+
+}
+
+
+/* ================= HEADER ================= */
+
+header {
+
+    height: 80px;
+
+    padding: 0 7%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: var(--cream);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    border-bottom: 1px solid #eee2d6;
+
+}
+
+
+/* LOGO */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+.logo > span {
+
+    width: 43px;
+
+    height: 43px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: var(--brown);
+
+    color: white;
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 25px;
+
+}
+
+
+.logo strong {
+
+    display: block;
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 18px;
+
+}
+
+
+.logo small {
+
+    display: block;
+
+    font-size: 9px;
+
+    color: var(--gold);
+
+    letter-spacing: 4px;
+
+}
+
+
+/* NAV */
+
+nav {
+
+    display: flex;
+
+    gap: 35px;
+
+}
+
+
+nav a {
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    color: var(--brown-light);
+
+    transition: .3s;
+
+}
+
+
+nav a:hover {
+
+    color: var(--pink-dark);
+
+}
+
+
+.menu {
+
+    display: none;
+
+    border: none;
+
+    background: none;
+
+    font-size: 25px;
+
+    color: var(--brown);
+
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+
+    min-height: 680px;
+
+    padding: 80px 8%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 60px;
+
+}
+
+
+.hero-text {
+
+    max-width: 620px;
+
+}
+
+
+.mini-title {
+
+    color: var(--pink-dark);
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.hero h1 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: clamp(50px, 6vw, 82px);
+
+    font-weight: 400;
+
+    line-height: 1.05;
+
+    margin-bottom: 25px;
+
+}
+
+
+.hero h1 span {
+
+    color: var(--pink-dark);
+
+    font-style: italic;
+
+}
+
+
+.description {
+
+    max-width: 500px;
+
+    color: var(--gray);
+
+    line-height: 1.8;
+
+    font-size: 14px;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* BOTONES */
+
+.buttons {
+
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.button {
+
+    padding: 14px 25px;
+
+    border-radius: 4px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    transition: .3s;
+
+}
+
+
+.main-button {
+
+    background: var(--brown);
+
+    color: white;
+
+}
+
+
+.main-button:hover {
+
+    background: var(--pink-dark);
+
+    transform: translateY(-3px);
+
+}
+
+
+.outline-button {
+
+    border: 1px solid var(--brown);
+
+}
+
+
+.outline-button:hover {
+
+    background: var(--brown);
+
+    color: white;
+
+}
+
+
+/* POSTRE HERO */
+
+.hero-dessert {
+
+    width: 430px;
+
+    height: 430px;
+
+    position: relative;
+
+}
+
+
+.circle {
+
+    width: 390px;
+
+    height: 390px;
+
+    border-radius: 50%;
+
+    background:
+
+        radial-gradient(
+
+            circle,
+
+            #fff 0%,
+            #fff 33%,
+            #f4d9b1 34%,
+            #d69a66 65%,
+            #8e513b 66%,
+            #8e513b 100%
+
+        );
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-shadow: 15px 20px 50px rgba(74,45,36,.18);
+
+    animation: floating 4s infinite ease-in-out;
+
+}
+
+
+.cake {
+
+    font-size: 125px;
+
+}
+
+
+.floating-card {
+
+    position: absolute;
+
+    bottom: 25px;
+
+    left: 0;
+
+    background: white;
+
+    padding: 15px 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.1);
+
+}
+
+
+.floating-card strong {
+
+    color: var(--pink-dark);
+
+    font-size: 30px;
+
+    font-family: 'DM Serif Display', serif;
+
+}
+
+
+.floating-card span {
+
+    font-size: 10px;
+
+    line-height: 1.3;
+
+}
+
+
+/* ================= FRASE ================= */
+
+.quote {
+
+    padding: 60px 10%;
+
+    background: var(--brown);
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    text-align: center;
+
+}
+
+
+.quote h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: clamp(25px, 4vw, 42px);
+
+    font-weight: 400;
+
+}
+
+
+.quote em {
+
+    color: var(--pink);
+
+}
+
+
+/* ================= CATÁLOGO ================= */
+
+.catalog {
+
+    padding: 100px 8%;
+
+}
+
+
+.section-heading {
+
+    text-align: center;
+
+    margin-bottom: 50px;
+
+}
+
+
+.section-heading p {
+
+    color: var(--pink-dark);
+
+    letter-spacing: 3px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+}
+
+
+.section-heading h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 48px;
+
+    font-weight: 400;
+
+    margin-top: 8px;
+
+}
+
+
+/* PRODUCTOS */
+
+.products {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    max-width: 1150px;
+
+    margin: auto;
+
+}
+
+
+.product {
+
+    background: white;
+
+    border: 1px solid #eee2d6;
+
+    transition: .35s;
+
+}
+
+
+.product:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(74,45,36,.12);
+
+}
+
+
+.product-picture {
+
+    height: 230px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+}
+
+
+.product-picture span {
+
+    font-size: 90px;
+
+}
+
+
+.dulce {
+
+    background: #f3d19c;
+
+}
+
+
+.arroz {
+
+    background: #eee4cf;
+
+}
+
+
+.coco {
+
+    background: #e8d2aa;
+
+}
+
+
+.leche {
+
+    background: #f2dfc2;
+
+}
+
+
+.queso {
+
+    background: #eac17c;
+
+}
+
+
+.frutas {
+
+    background: #f5c0b4;
+
+}
+
+
+.favorite {
+
+    position: absolute;
+
+    top: 15px;
+
+    right: 15px;
+
+    width: 32px;
+
+    height: 32px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--pink-dark);
+
+    cursor: pointer;
+
+}
+
+
+.product-info {
+
+    padding: 25px;
+
+}
+
+
+.rating {
+
+    color: var(--gold);
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.product h3 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 25px;
+
+    font-weight: 400;
+
+    margin: 5px 0;
+
+}
+
+
+.product-info p {
+
+    color: var(--gray);
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    margin-bottom: 18px;
+
+}
+
+
+.product-bottom {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+}
+
+
+.product-bottom strong {
+
+    color: var(--brown);
+
+    font-size: 18px;
+
+}
+
+
+.product-bottom button {
+
+    border: none;
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    background: var(--brown);
+
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+
+.product-bottom button:hover {
+
+    background: var(--pink-dark);
+
+    transform: scale(1.1);
+
+}
+
+
+/* ================= HISTORIA ================= */
+
+.story {
+
+    padding: 100px 8%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 80px;
+
+    background: #f5e9db;
+
+}
+
+
+.story-image {
+
+    height: 500px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #c77b6b,
+            #744333
+        );
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: relative;
+
+}
+
+
+.big-letter {
+
+    font-family: 'DM Serif Display', serif;
+
+    color: rgba(255,255,255,.15);
+
+    font-size: 300px;
+
+}
+
+
+.story-label {
+
+    position: absolute;
+
+    bottom: 30px;
+
+    left: 30px;
+
+    background: white;
+
+    padding: 12px 20px;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    font-weight: 700;
+
+}
+
+
+.story-text h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: clamp(35px, 5vw, 55px);
+
+    line-height: 1.1;
+
+    font-weight: 400;
+
+    margin-bottom: 25px;
+
+}
+
+
+.story-text > p:not(.mini-title) {
+
+    color: var(--gray);
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin-bottom: 18px;
+
+}
+
+
+.stats {
+
+    display: flex;
+
+    gap: 50px;
+
+    margin-top: 30px;
+
+}
+
+
+.stats div {
+
+    text-align: center;
+
+}
+
+
+.stats strong {
+
+    display: block;
+
+    font-family: 'DM Serif Display', serif;
+
+    color: var(--pink-dark);
+
+    font-size: 27px;
+
+}
+
+
+.stats span {
+
+    color: var(--gray);
+
+    font-size: 10px;
+
+}
+
+
+/* ================= PEDIDOS ================= */
+
+.order {
+
+    padding: 100px 8%;
+
+}
+
+
+.order-box {
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    background: var(--brown);
+
+    color: white;
+
+    padding: 60px;
+
+    display: grid;
+
+    grid-template-columns: .8fr 1.2fr;
+
+    gap: 60px;
+
+}
+
+
+.order-box h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 55px;
+
+    font-weight: 400;
+
+    margin-bottom: 15px;
+
+}
+
+
+.order-box > div > p:not(.mini-title) {
+
+    color: #d8c8c0;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+}
+
+
+/* FORMULARIO */
+
+form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+}
+
+
+form input,
+form select,
+form textarea {
+
+    border: none;
+
+    background: rgba(255,255,255,.1);
+
+    color: white;
+
+    padding: 14px;
+
+    outline: none;
+
+    resize: vertical;
+
+}
+
+
+form input::placeholder,
+form textarea::placeholder {
+
+    color: #cdbdb5;
+
+}
+
+
+form select option {
+
+    color: var(--brown);
+
+}
+
+
+form button {
+
+    border: none;
+
+    padding: 15px;
+
+    background: var(--pink);
+
+    color: var(--brown);
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+
+form button:hover {
+
+    background: white;
+
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+
+    background: #281815;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 60px 8% 25px;
+
+}
+
+
+.footer-logo {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.footer-logo > span {
+
+    width: 40px;
+
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: var(--pink);
+
+    color: var(--brown);
+
+    font-family: 'DM Serif Display', serif;
+
+}
+
+
+.footer-logo strong {
+
+    display: block;
+
+    font-family: 'DM Serif Display', serif;
+
+}
+
+
+.footer-logo small {
+
+    display: block;
+
+    color: var(--pink);
+
+    font-size: 8px;
+
+    letter-spacing: 3px;
+
+}
+
+
+footer > p {
+
+    color: #b9aaa5;
+
+    font-size: 12px;
+
+}
+
+
+.social {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin: 25px 0 40px;
+
+}
+
+
+.social a {
+
+    color: var(--pink);
+
+    font-size: 12px;
+
+}
+
+
+.copyright {
+
+    border-top: 1px solid #463531;
+
+    padding-top: 20px;
+
+    color: #8e7c77;
+
+    font-size: 10px;
+
+}
+
+
+/* ================= CARRITO ================= */
+
+.cart {
+
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 50%;
+
+    background: var(--pink-dark);
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 22px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.2);
+
+    z-index: 500;
+
+}
+
+
+.cart span {
+
+    position: absolute;
+
+    right: -4px;
+
+    top: -4px;
+
+    width: 21px;
+
+    height: 21px;
+
+    background: var(--brown);
+
+    border-radius: 50%;
+
+    font-size: 11px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+/* ================= ANIMACIÓN ================= */
+
+@keyframes floating {
+
+    0%, 100% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-15px);
+
+    }
+
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+
+    .products {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    .hero {
+
+        padding: 70px 6%;
+
+    }
+
+
+    .hero-dessert {
+
+        width: 330px;
+
+        height: 330px;
+
+    }
+
+
+    .circle {
+
+        width: 300px;
+
+        height: 300px;
+
+    }
+
+
+    .story {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .order-box {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    header {
+
+        height: 70px;
+
+    }
+
+
+    .menu {
+
+        display: block;
+
+    }
+
+
+    nav {
+
+        display: none;
+
+        position: absolute;
+
+        top: 70px;
+
+        left: 0;
+
+        width: 100%;
+
+        background: var(--cream);
+
+        flex-direction: column;
+
+        padding: 25px;
+
+        gap: 20px;
+
+        text-align: center;
+
+        box-shadow: 0 10px 20px rgba(0,0,0,.08);
+
+    }
+
+
+    nav.active {
+
+        display: flex;
+
+    }
+
+
+    .hero {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 60px 6%;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 52px;
+
+    }
+
+
+    .description {
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+    }
+
+
+    .buttons {
+
+        justify-content: center;
+
+    }
+
+
+    .hero-dessert {
+
+        width: 280px;
+
+        height: 280px;
+
+    }
+
+
+    .circle {
+
+        width: 250px;
+
+        height: 250px;
+
+    }
+
+
+    .cake {
+
+        font-size: 85px;
+
+    }
+
+
+    .products {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .catalog,
+    .story,
+    .order {
+
+        padding: 70px 6%;
+
+    }
+
+
+    .section-heading h2 {
+
+        font-size: 40px;
+
+    }
+
+
+    .story-image {
+
+        height: 350px;
+
+    }
+
+
+    .big-letter {
+
+        font-size: 220px;
+
+    }
+
+
+    .stats {
+
+        justify-content: space-between;
+
+        gap: 10px;
+
+    }
+
+
+    .order-box {
+
+        padding: 35px 25px;
+
+        gap: 35px;
+
+    }
+
+
+    .order-box h2 {
+
+        font-size: 45px;
+
+    }
+
+}
